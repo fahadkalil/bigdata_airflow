@@ -36,7 +36,7 @@ x-airflow-common: &airflow-common
 
 services:
   airflow-postgres:
-    image: postgres:14.0
+    image: postgres:17-alpine
     container_name: airflow_postgres
     environment:
       POSTGRES_USER: airflow
